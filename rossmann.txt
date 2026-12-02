@@ -571,7 +571,6 @@
 5997321778747 Durex Feel Ultra Thin óvszer - 20 db
 5997385703037 Medifleur lábkrém cukorbetegek részére - 100 ml
 5997536305301 Milumil Komfort HA 1 speciális gyógyászati célra szánt élelmiszer 0 hónapos kortól - 600 g
-5997591703432 BioContour Baby tápláló test-és arcápoló krém - 250 ml
 5997591703531 BioContour Baby nyugatató popsiápoló krém - 100 ml
 5997652311118 Sába Női intim mosakodó illatmentes - 250 ml
 5997652311217 Saba intim síkosító - 75 ml
@@ -642,12 +641,10 @@
 5999116701053 Dora Natura No.13 bababalzsam - 30 ml
 5999116701701 Dora Natura Levendulaolajos popsikrém - 100 ml
 5999116702135 Dora Natura Krémes mandulaolaj babatestápoló - 200 ml
-5999116702142 Dora Natura Levendulavizes babatestápoló - 200 ml
 5999116702159 Dora Natura Sárgabarackmag olajos babatestápoló - 200 ml
 5999116702166 Dora Natura Körömvirágos babafürdető és sampon - 200 ml
 5999116702173 Dora Natura Levendulaolajos babafürdető és sampon - 200 ml
 5999116702180 Dora Natura Babapúder illatú babafürdető és sampon - 200 ml
-5999116702203 Dora Natura Gránátalma tusfürdő - 200 ml
 5999511550768 Mecsek tejszaporító filteres tea 20x2 g - 40 g
 5999518572060 Corega Erős Rögzítés mentolos műfogsorrögzítő krém - 40 g
 5999518587989 Corega ízmentes műfogsorrögzítő duopack 2x40 g - 80 g

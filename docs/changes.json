@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-02",
+    "rossmann": {
+      "added": [],
+      "removed": [
+        {
+          "id": "5997591703432",
+          "name": "BioContour Baby tápláló test-és arcápoló krém - 250 ml"
+        },
+        {
+          "id": "5999116702142",
+          "name": "Dora Natura Levendulavizes babatestápoló - 200 ml"
+        },
+        {
+          "id": "5999116702203",
+          "name": "Dora Natura Gránátalma tusfürdő - 200 ml"
+        }
+      ]
+    },
+    "dm": {
+      "added": [],
+      "removed": []
+    }
+  },
+  {
     "date": "2026-11-26",
     "rossmann": {
       "added": [
