@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-03",
+    "rossmann": {
+      "added": [
+        {
+          "id": "3574661776569",
+          "name": "o.b. menstruációs bugyi XS/S - 1 db"
+        },
+        {
+          "id": "3574661776873",
+          "name": "o.b. menstruációs bugyi M/L - 1 db"
+        },
+        {
+          "id": "3574661776903",
+          "name": "o.b. menstruációs bugyi XL/XXL - 1 db"
+        }
+      ],
+      "removed": [
+        {
+          "id": "3574661776569",
+          "name": "o.b. menstruációs bugyi - 1 db"
+        },
+        {
+          "id": "3574661776873",
+          "name": "o.b. menstruációs bugyi - 1 db"
+        },
+        {
+          "id": "3574661776903",
+          "name": "o.b. menstruációs bugyi - 1 db"
+        }
+      ]
+    },
+    "dm": {
+      "added": [],
+      "removed": []
+    }
+  },
+  {
     "date": "2026-12-02",
     "rossmann": {
       "added": [],
