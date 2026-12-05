@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-05",
+    "rossmann": {
+      "added": [
+        {
+          "id": "3870128041226",
+          "name": "Violeta Long tisztasági betét - 50 db"
+        }
+      ],
+      "removed": [
+        {
+          "id": "3870128023741",
+          "name": "Violeta Long tisztasági betét - 50 db"
+        },
+        {
+          "id": "7322542560723",
+          "name": "Libero Up&Go Triple Box bugyipelenka 4-es méret, 8-14 kg - 126 db"
+        }
+      ]
+    },
+    "dm": {
+      "added": [],
+      "removed": []
+    }
+  },
+  {
     "date": "2026-12-03",
     "rossmann": {
       "added": [

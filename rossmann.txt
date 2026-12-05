@@ -82,7 +82,6 @@
 3856013223359 Vizol S Intensive oldatos szemcsepp - 10 ml
 3870128000957 Violeta Double Care hidratáló törlőkendők kecsketej kivonattal - 72 db
 3870128023680 Violeta tisztasági betét normál - 50 db
-3870128023741 Violeta Long tisztasági betét - 50 db
 3870128030893 Violeta Double Care sampon kecsketejes fehérjével - 400 ml
 3870128030923 Violeta Double Care fürdő kecsketej fehérjével - 400 ml
 3870128030954 Violeta Double Care sampon és fürdő kecsketej fehérjével - 400 ml
@@ -93,6 +92,7 @@
 3870128041011 Violeta Night egészségügyi betét - 10 db
 3870128041042 Violeta Night egészségügyi betét - 20 db
 3870128041073 Violeta Normal tisztasági betét - 20 db
+3870128041226 Violeta Long tisztasági betét - 50 db
 4001638523127 Weleda Bio Natur körömvirágos baba tusfürdő és sampon - 200 ml
 4001638523165 Weleda Bio körömvirágos baba popsikrém pelenkakiütés ellen - 75 ml
 4003626118513 Ohropax Classic viaszos füldugó - 12 db
@@ -826,7 +826,6 @@
 7322542531426 Libero Comfort Mega Pack nadrágpelenka 6-os 13-20kg - 60 db
 7322542536421 Libero Jumbo Up&Go bugyipelenka 7-es 17+kg - 32 db
 7322542537688 Libero Comfort Mega Pack nadrágpelenka 7-es méret, 16-26 kg - 54 db
-7322542560723 Libero Up&Go Triple Box bugyipelenka 4-es méret, 8-14 kg - 126 db
 7322542560808 Libero Up&Go Triple Box bugyipelenka 5-ös méret, 12-18 kg - 114 db
 7322542566589 Libero Comfort Triple Box nadrágpelenka 6-os méret, 13-20 kg - 84 db
 7322542675052 Libresse Ultra Night Extra Wing egészségügyi betét - 16 db
