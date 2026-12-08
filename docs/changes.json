@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-08",
+    "rossmann": {
+      "added": [
+        {
+          "id": "7310791193892",
+          "name": "Libresse Dailies Style String tisztasági betét tanga fehérneműhöz - 30 db"
+        }
+      ],
+      "removed": [
+        {
+          "id": "5999116701701",
+          "name": "Dora Natura Levendulaolajos popsikrém - 100 ml"
+        }
+      ]
+    },
+    "dm": {
+      "added": [],
+      "removed": []
+    }
+  },
+  {
     "date": "2026-12-05",
     "rossmann": {
       "added": [

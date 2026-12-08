@@ -639,7 +639,6 @@
 5999109103864 Sudocrem Multi-Expert bőrvédő krém - 125 g
 5999109103871 Sudocrem Multi-Expert bőrvédő krém - 250 g
 5999116701053 Dora Natura No.13 bababalzsam - 30 ml
-5999116701701 Dora Natura Levendulaolajos popsikrém - 100 ml
 5999116702135 Dora Natura Krémes mandulaolaj babatestápoló - 200 ml
 5999116702159 Dora Natura Sárgabarackmag olajos babatestápoló - 200 ml
 5999116702166 Dora Natura Körömvirágos babafürdető és sampon - 200 ml
@@ -774,6 +773,7 @@
 7310616041551 Salvequick sebtapasz, 4 féle méret - 22 db
 7310616265247 Salvequick átlátszó sebtapasz, különböző méret - 20 db
 7310790088731 Libresse Ultra Normal egészségügyi betét - 10 db
+7310791193892 Libresse Dailies Style String tisztasági betét tanga fehérneműhöz - 30 db
 7310791245607 Libresse Ultra Thin Normal vékony szárnyas egészségügyi betét - 20 db
 7310794282005 Libresse Dailies Classic Protection Regular tisztasági betét - 50 db
 7322540083064 Libresse Regular+ Natural Care egészségügyi betét - 10 db
