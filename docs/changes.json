@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-10",
+    "rossmann": {
+      "added": [
+        {
+          "id": "0612322000394",
+          "name": "Nairns gluténmentes teljeskiőrlésű zabkeksz sajttal - 180 g"
+        }
+      ],
+      "removed": []
+    },
+    "dm": {
+      "added": [],
+      "removed": []
+    }
+  },
+  {
     "date": "2026-12-08",
     "rossmann": {
       "added": [
