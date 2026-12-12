@@ -406,6 +406,7 @@
 5054563039033 Corega Max Kontroll műfogsorrögzítő krém - 40 g
 5054563097859 Corega Erős Rögzítés XL műfogsorrögzítő krém - 70 g
 5054563203106 Corega ízmentes műfogsorrögzítő krém - 40 g
+5054563233844 Sensodyne Repair & Protect Mint fogkrém - 75 ml
 5054563243935 Corega Friss Ízű műfogsorrögzítő krém - 40 g
 5054563285980 Corega Tabs Bio Formula műfogsortisztító tabletta - 30 db
 5054563287632 Corega Bio Formula műfogsortisztító tabletta - 108 db
@@ -473,7 +474,6 @@
 5900516302351 Bella For Teens Ultra Sensitive ultravékony légátereszto szárnyas egészségügyi betét - 10 db
 5900516302412 Bella for Teens Energy egészségügyi betét - 10 db
 5900516304782 Bella Ideale Normal ultra vékony egészségügyi betét - 20 db
-5900516304805 Bella Ideale Night ultravékony éjszakai egészségügyi betét - 14 db
 5900516310370 Bella Classic tisztasági betét - 60 db
 5900516310417 Bella Panty Classic tisztasági betét - 20 db
 5900516310431 Bella Panty Soft Deo Fresh tisztasági betét - 20 db
@@ -572,7 +572,6 @@
 5997321778747 Durex Feel Ultra Thin óvszer - 20 db
 5997385703037 Medifleur lábkrém cukorbetegek részére - 100 ml
 5997536305301 Milumil Komfort HA 1 speciális gyógyászati célra szánt élelmiszer 0 hónapos kortól - 600 g
-5997591703531 BioContour Baby nyugatató popsiápoló krém - 100 ml
 5997652311118 Sába Női intim mosakodó illatmentes - 250 ml
 5997652311217 Saba intim síkosító - 75 ml
 5997672302196 Milumil Optima 1 anyatej-helyettesítő tápszer 0 hónapos kortól - 900 g

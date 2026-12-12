@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-12",
+    "rossmann": {
+      "added": [
+        {
+          "id": "5054563233844",
+          "name": "Sensodyne Repair & Protect Mint fogkrém - 75 ml"
+        }
+      ],
+      "removed": [
+        {
+          "id": "5900516304805",
+          "name": "Bella Ideale Night ultravékony éjszakai egészségügyi betét - 14 db"
+        },
+        {
+          "id": "5997591703531",
+          "name": "BioContour Baby nyugatató popsiápoló krém - 100 ml"
+        }
+      ]
+    },
+    "dm": {
+      "added": [],
+      "removed": []
+    }
+  },
+  {
     "date": "2026-12-10",
     "rossmann": {
       "added": [
