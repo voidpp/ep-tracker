@@ -2,7 +2,7 @@
 0000042241287 Hipp Babysanft kacsás pumpás mosakodóhab - 250 ml
 0000042241294 Hipp Babysanft kacsás utántöltő mosakodóhab - 250 ml
 0000042241317 Hipp Sensitiv Babysanft fókás tusfürdo és sampon - 200 ml
-0000042419884 Nivea Intimo intim törlőkendő aloe - 15 db
+0000042419884 Nivea Intimo aloe intim törlőkendő - 15 db
 0000042428268 Hipp Babysnaft ajakápoló - 4,8 g
 0612322000394 Nairns gluténmentes teljeskiőrlésű zabkeksz sajttal - 180 g
 0612322000783 Nairns gluténmentes zabkeksz kókusszal és étcsokoládéval - 160 g
@@ -152,8 +152,8 @@
 4019042000905 Masculan Gold óvszer - 10 db
 4019042001100 Masculan Frutti Edition óvszer - 10 db
 4019042002114 Masculan óvszer - 21 db
-4019042050108 Masculan síkosító - 50 ml
 4019042701468 Masculan pumpás síkosító eper - 75 ml
+4019042701505 Masculan síkosító - 50 ml
 4020928000131 Prokudent Neutral műfogsorrögzítő krém - 40 g
 4020928000148 Prokudent Medium műfogsorrögzítő krém - 40 g
 4021091002144 Wörishofeni Darmpflege emésztést segítő tabletta - 42 db
@@ -1057,7 +1057,7 @@
 9001616858505 MAM Easy Active cumisüveg 4 hónapos kortól 330 ml - 1 db
 9001616864506 Mam melltartóbetét - 30 db
 9001616872150 Mam Easy to Drink Cup itatópohár 8 hónapos kortól 290 ml - 1 db
-9005800354521 NIVEA INTIMO Fresh Intim mosakodógél - 50 ml
+9005800354521 Nivea Intimo Fresh intim mosakodógél - 50 ml
 9005800369075 Nivea Baby sampon - 200 ml
 9005800369112 Nivea Baby sampon és fürdető - 500 ml
 9005800369174 Nivea Baby Bed Time Head To Toe tusfürdő - 200 ml
@@ -1067,7 +1067,7 @@
 9005800386232 Hansaplast Kids Aqua Protect sebtapasz - 20 db
 9005800386447 Hansaplast Extra Robust vízálló sebtapasz - 16 db
 9005800387468 Hansaplast Second Skin Protection sebtapasz - 6 db
-9005800397993 NIVEA INTIMO Sensitive Intim Mosakodógél - 250 ml
+9005800397993 Nivea Intimo Sensitive intim mosakodógél - 250 ml
 9005800398013 Nivea Intimo Mild intim mosakodógél - 250 ml
 9062300138075 Hipp 1 Bio Combiotik tejalapú anyatej-helyettesítő tápszer - 300 g
 9120044184748 t.o.c. menstruációs kehely S - 1 db
